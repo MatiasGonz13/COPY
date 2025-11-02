@@ -1,0 +1,26 @@
+id,book_name,book_category,transaction_type,price,status,popularity_score,available_quantity
+1,El princesito,infantil,venta,9000,disponible,70,7
+2,Convergente,fantasía,arriendo,16500,agotado,13,0
+3,Mamelucho,infantil,arriendo,6500,disponible,99,10
+4,C++ for dummies,computación,venta,10000,disponible,200,5
+5,El Quijote,literatura,venta,12000,disponible,95,8
+6,Cálculo I,educación,arriendo,3500,agotado,88,0
+7,Introducción a la Física,ciencias,venta,18000,disponible,77,9
+8,Historia de Chile,historia,venta,9500,disponible,80,6
+9,Programación en Python,computación,arriendo,5000,agotado,92,0
+10,La Odisea,literatura,venta,7000,disponible,84,1
+11,Álgebra Lineal,matemática,venta,15000,disponible,75,7
+12,Ciencia y Sociedad,ciencias,arriendo,4200,disponible,63,3
+13,Macroeconomía,economía,venta,21000,agotado,70,0
+14,Biología Celular,ciencias,arriendo,6000,disponible,81,5
+15,Química General,ciencias,venta,17000,disponible,76,8
+16,Redes de Computadores,computación,arriendo,5800,disponible,90,2
+17,Gramática Española,lenguaje,venta,8000,disponible,65,9
+18,El Principito,literatura,venta,5000,agotado,99,0
+19,Sociología Básica,educación,arriendo,4700,agotado,71,0
+20,Microeconomía,economía,venta,22000,disponible,74,1
+21,Geografía Universal,geografía,arriendo,3500,disponible,60,7
+22,Estádística,estadística,venta,19500,disponible,85,3
+23,La Eneida,literatura,arriendo,4100,agotado,66,0
+24,Introducción a la Inteligencia Artificial,computación,venta,25000,disponible,97,5
+25,Filosofía Moderna,filosofía,arriendo,4300,disponible,64,8
